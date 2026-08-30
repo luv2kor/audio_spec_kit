@@ -1,0 +1,4251 @@
+{
+  "metadata": {
+    "extracted_at": "2026-08-03T23:20:22.351708",
+    "qea_file": "/home/bdan1kor/Desktop/AI_First/AudioControl_CodeGen/.vscode/artifacts/ea-models/AudioControl_Design.qea",
+    "workspace_root": "/home/bdan1kor/Desktop/AI_First/AudioControl_CodeGen",
+    "scope_path": "Subsystem Audio.BuildingSet.Subsystems.Software.Audio.Management and Control.AudioHAL.Components.AudioControl",
+    "target_objects": [
+      13,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  "packages": {
+    "1": {
+      "id": 1,
+      "name": "Model",
+      "parent_id": 0,
+      "path": "Model",
+      "ea_guid": "{30F8D74A-805F-43c4-A8A8-7AA89C45A11F}",
+      "namespace": "",
+      "notes": ""
+    },
+    "2": {
+      "id": 2,
+      "name": "AudioControl",
+      "parent_id": 1,
+      "path": "Model.AudioControl",
+      "ea_guid": "{8F648F2A-6987-C62A-AB14-571265EFCF21}",
+      "namespace": null,
+      "notes": null
+    },
+    "3": {
+      "id": 3,
+      "name": "ReturnTypes",
+      "parent_id": 2,
+      "path": "Model.AudioControl.ReturnTypes",
+      "ea_guid": "{B3B9CABF-2065-A89B-AD81-58656D2D4CAE}",
+      "namespace": null,
+      "notes": null
+    },
+    "4": {
+      "id": 4,
+      "name": "Documentation",
+      "parent_id": 2,
+      "path": "Model.AudioControl.Documentation",
+      "ea_guid": "{8BE9A9E0-3614-D3F6-A1A4-11CBC57FF34A}",
+      "namespace": null,
+      "notes": null
+    },
+    "5": {
+      "id": 5,
+      "name": "Diagrams",
+      "parent_id": 4,
+      "path": "Model.AudioControl.Documentation.Diagrams",
+      "ea_guid": "{96ED5D58-333A-1F8B-BA5A-56D61A3D4738}",
+      "namespace": null,
+      "notes": null
+    },
+    "6": {
+      "id": 6,
+      "name": "sequences",
+      "parent_id": 5,
+      "path": "Model.AudioControl.Documentation.Diagrams.sequences",
+      "ea_guid": "{A46D466E-6920-3D0D-BB01-0F872E70BA7B}",
+      "namespace": null,
+      "notes": null
+    },
+    "7": {
+      "id": 7,
+      "name": "Components",
+      "parent_id": 2,
+      "path": "Model.AudioControl.Components",
+      "ea_guid": "{99DF6665-92CA-73DD-A700-B27DAEE4329A}",
+      "namespace": null,
+      "notes": null
+    },
+    "8": {
+      "id": 8,
+      "name": "Usecases",
+      "parent_id": 2,
+      "path": "Model.AudioControl.Usecases",
+      "ea_guid": "{A6A3D4F5-86C9-F9D5-BD00-21C42E06FFB4}",
+      "namespace": null,
+      "notes": null
+    },
+    "9": {
+      "id": 9,
+      "name": "Classes",
+      "parent_id": 2,
+      "path": "Model.AudioControl.Classes",
+      "ea_guid": "{A8EB7C8D-38E5-1C7A-9E09-89CBDB33CD68}",
+      "namespace": null,
+      "notes": null
+    },
+    "10": {
+      "id": 10,
+      "name": "Public Interfaces",
+      "parent_id": 2,
+      "path": "Model.AudioControl.Public Interfaces",
+      "ea_guid": "{BB77DDFC-239E-03A1-A6A6-E6E878A4391F}",
+      "namespace": null,
+      "notes": null
+    }
+  },
+  "objects": {
+    "13": {
+      "object_id": 13,
+      "name": "IAudioControl",
+      "object_type": "Interface",
+      "stereotype": null,
+      "ea_guid": "{8C95D414-DBA3-66FA-A6D8-B06AD3D5250E}",
+      "package_id": 10,
+      "note": null,
+      "visibility": null,
+      "abstract": "1",
+      "author": "RRP3KOR",
+      "created_date": "2026-05-20 17:06:18",
+      "modified_date": "2026-05-20 17:06:27",
+      "attributes": [],
+      "operations": [
+        {
+          "operation_id": 1,
+          "object_id": 13,
+          "name": "registerFocusListener",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{979ED8C8-461E-0A1E-8F10-975A3C497E05}",
+          "parameters": [
+            {
+              "operation_id": 1,
+              "name": "listener",
+              "type": "android.hardware.automotive.audiocontrol.IFocusListener",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{84743A9A-73F5-6C9A-BB61-3B36C76D6D1C}"
+            }
+          ]
+        },
+        {
+          "operation_id": 2,
+          "object_id": 13,
+          "name": "registerGainCallback",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{BECC3BA8-868D-A086-825C-E0A581553922}",
+          "parameters": [
+            {
+              "operation_id": 2,
+              "name": "callback",
+              "type": "android.hardware.automotive.audiocontrol.IAudioGainCallback",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{AC72754B-6D4A-D95C-AEA8-1934ADC6140D}"
+            }
+          ]
+        },
+        {
+          "operation_id": 3,
+          "object_id": 13,
+          "name": "setAudioDeviceGainsChanged",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{ADC78039-72D1-3171-BD8B-B75EB23E6F94}",
+          "parameters": [
+            {
+              "operation_id": 3,
+              "name": "reasons",
+              "type": "android.hardware.automotive.audiocontrol.Reasons[]",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{8987A40D-D484-2F45-B44C-EF975D3A9297}"
+            },
+            {
+              "operation_id": 3,
+              "name": "gains",
+              "type": "android.hardware.automotive.audiocontrol.AudioGainConfigInfo[]",
+              "default": null,
+              "kind": "in",
+              "position": 1,
+              "ea_guid": "{90AC99F9-99C5-9F8D-A45C-CBABE8AED61E}"
+            }
+          ]
+        },
+        {
+          "operation_id": 4,
+          "object_id": 13,
+          "name": "setBalanceTowardRight",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B9730BB9-D91D-C77E-B98B-7C07AA228429}",
+          "parameters": [
+            {
+              "operation_id": 4,
+              "name": "value",
+              "type": "float",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{A391D885-7D47-958B-822B-98DD35AA5A46}"
+            }
+          ]
+        },
+        {
+          "operation_id": 5,
+          "object_id": 13,
+          "name": "setFadeTowardFront",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{84C1A5F1-A21D-64A6-95F2-6BDE3EEADC88}",
+          "parameters": [
+            {
+              "operation_id": 5,
+              "name": "value",
+              "type": "float",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{BC701664-E6BE-80DB-ADB2-FA840C31A0B1}"
+            }
+          ]
+        },
+        {
+          "operation_id": 6,
+          "object_id": 13,
+          "name": "onAudioFocusChangeWithMetaData",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B9A7B936-24C3-2AAE-B81A-2FCCA39A4600}",
+          "parameters": [
+            {
+              "operation_id": 6,
+              "name": "playbackMetaData",
+              "type": "android.hardware.audio.common.PlaybackTrackMetadata",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{91E2E64D-C816-A0B0-A5AA-797262463DD2}"
+            },
+            {
+              "operation_id": 6,
+              "name": "zoneId",
+              "type": "int",
+              "default": null,
+              "kind": "in",
+              "position": 1,
+              "ea_guid": "{AFD683D1-4BC4-87C8-9BA9-C80C30D14E5A}"
+            },
+            {
+              "operation_id": 6,
+              "name": "focusChange",
+              "type": "android.hardware.automotive.audiocontrol.AudioFocusChange",
+              "default": null,
+              "kind": "in",
+              "position": 2,
+              "ea_guid": "{BD4D778D-1366-9B78-B24B-0EDA8DDB4047}"
+            }
+          ]
+        },
+        {
+          "operation_id": 7,
+          "object_id": 13,
+          "name": "onDevicesToMuteChange",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B1932807-75AC-F056-AD79-3292C4557A84}",
+          "parameters": [
+            {
+              "operation_id": 7,
+              "name": "mutingInfos",
+              "type": "android.hardware.automotive.audiocontrol.MutingInfo[]",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{B3FFF644-7E1B-E676-9612-0A0E334DE7EB}"
+            }
+          ]
+        },
+        {
+          "operation_id": 8,
+          "object_id": 13,
+          "name": "onDevicesToDuckChange",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{ACD7040B-AE0B-EA78-A99E-932995DD4EC9}",
+          "parameters": [
+            {
+              "operation_id": 8,
+              "name": "duckingInfos",
+              "type": "android.hardware.automotive.audiocontrol.DuckingInfo[]",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{99FAC728-5D62-F961-BA60-BA980E5184C3}"
+            }
+          ]
+        },
+        {
+          "operation_id": 9,
+          "object_id": 13,
+          "name": "setModuleChangeCallback",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{946A58C5-91BD-C28F-9E0F-33701EAEB050}",
+          "parameters": [
+            {
+              "operation_id": 9,
+              "name": "callback",
+              "type": "android.hardware.automotive.audiocontrol.IModuleChangeCallback",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{AA2930F9-815E-5655-922D-28C84F1CB257}"
+            }
+          ]
+        },
+        {
+          "operation_id": 10,
+          "object_id": 13,
+          "name": "clearModuleChangeCallback",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B9970828-0C69-9B6F-90F5-57DAFC83926D}",
+          "parameters": []
+        },
+        {
+          "operation_id": 11,
+          "object_id": 13,
+          "name": "onAudioFocusChange",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{9BA6BC0C-DC19-19C4-83E4-B39DFBAC371A}",
+          "parameters": [
+            {
+              "operation_id": 11,
+              "name": "usage",
+              "type": "String",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{822979EE-48FF-7D17-9CD3-C596BDB21E5F}"
+            },
+            {
+              "operation_id": 11,
+              "name": "zoneId",
+              "type": "int",
+              "default": null,
+              "kind": "in",
+              "position": 1,
+              "ea_guid": "{83806399-0E4B-B653-B018-2FA9796E7D68}"
+            },
+            {
+              "operation_id": 11,
+              "name": "focusChange",
+              "type": "AudioFocusChange",
+              "default": null,
+              "kind": "in",
+              "position": 2,
+              "ea_guid": "{89A5D784-FD9A-BF81-803E-644C27D18C3C}"
+            }
+          ]
+        }
+      ],
+      "generalizations": [],
+      "realizations": [],
+      "uses": [
+        {
+          "connector_id": 10,
+          "name": null,
+          "connector_type": "Dependency",
+          "start_object_id": 27,
+          "end_object_id": 13,
+          "ea_guid": "{B2D365CB-283E-76AE-9F3D-D95E6A942959}"
+        }
+      ]
+    },
+    "15": {
+      "object_id": 15,
+      "name": "IAudioGainCallback",
+      "object_type": "Interface",
+      "stereotype": null,
+      "ea_guid": "{AD89C28D-7ED1-7E77-A7DE-0931FEE0FB74}",
+      "package_id": 10,
+      "note": null,
+      "visibility": null,
+      "abstract": "1",
+      "author": "RRP3KOR",
+      "created_date": "2026-05-22 17:46:00",
+      "modified_date": "2026-07-15 15:47:22",
+      "attributes": [],
+      "operations": [
+        {
+          "operation_id": 28,
+          "object_id": 15,
+          "name": "onAudioDeviceGainsChanged",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": "1",
+          "code": null,
+          "ea_guid": "{8CCA76F6-798E-C739-A35B-2215CA0DADD4}",
+          "parameters": [
+            {
+              "operation_id": 28,
+              "name": "reasons",
+              "type": "in Reasons[]",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{8AE1C1E8-B38C-4DE7-B527-153ACBA08823}"
+            },
+            {
+              "operation_id": 28,
+              "name": "gains",
+              "type": "in AudioGainConfigInfo[]",
+              "default": null,
+              "kind": "in",
+              "position": 1,
+              "ea_guid": "{9E699E9F-05EB-8769-8E61-7328B9F737D2}"
+            }
+          ]
+        }
+      ],
+      "generalizations": [],
+      "realizations": [],
+      "uses": []
+    },
+    "16": {
+      "object_id": 16,
+      "name": "AudioControl",
+      "object_type": "Class",
+      "stereotype": null,
+      "ea_guid": "{90F81C64-97FE-38A9-8612-D84280119A77}",
+      "package_id": 9,
+      "note": null,
+      "visibility": null,
+      "abstract": "0",
+      "author": "RRP3KOR",
+      "created_date": "2026-05-20 17:09:00",
+      "modified_date": "2026-07-29 22:44:06",
+      "attributes": [],
+      "operations": [
+        {
+          "operation_id": 12,
+          "object_id": 16,
+          "name": "registerFocusListener",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B85CDEE9-43C5-3C5F-B247-2C048B29A1E9}",
+          "parameters": [
+            {
+              "operation_id": 12,
+              "name": "in_listener",
+              "type": "const std::shared_ptr<IFocusListener>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{8B56BC19-23F7-FA65-AB54-71ABA3B5C701}"
+            }
+          ]
+        },
+        {
+          "operation_id": 13,
+          "object_id": 16,
+          "name": "registerGainCallback",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "FUNCTION registerGainCallback(callback): \r\n    // Validation 1: Check if callback is null\r\n    IF callback IS NULL:\r\n        RETURN error_status\r\n    END IF\r\n    \r\n    // Validation 2: Check if handler is initialized\r\n    IF gainCallbackHandler IS NULL:\r\n        RETURN error_status\r\n    END IF\r\n    // Register the callback\r\n    result = gainCallbackHandler.registerCallback(callback)\r\n    \r\n    RETURN result\r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B9A9BB25-03AE-DEED-9409-74430A138B60}",
+          "parameters": [
+            {
+              "operation_id": 13,
+              "name": "in_callback",
+              "type": "const std::shared_ptr<IAudioGainCallback>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{AA903CED-619A-7FD0-A563-F9FCC3D70ED4}"
+            }
+          ]
+        },
+        {
+          "operation_id": 14,
+          "object_id": 16,
+          "name": "setAudioDeviceGainsChanged",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "FUNCTION setAudioDeviceGainsChanged(reasons, gains):\r\n    \r\n    // Log function entry with parameter counts\r\n    // Validation: Check if callback handler is initialized\r\n    IF gainCallbackHandler IS NULL:\r\n        RETURN error_status\r\n    END IF\r\n    \r\n    // Delegate notification to handler\r\n    result = gainCallbackHandler.notifyAudioDeviceGainsChanged(reasons, gains)\r\n    \r\n    RETURN result\r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{8B20215F-73BD-D9DA-8717-F0E7BDEB6265}",
+          "parameters": [
+            {
+              "operation_id": 14,
+              "name": "in_reasons",
+              "type": "const std::vector<Reasons>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{A719AB99-B2DA-7369-B0BF-2776F049B595}"
+            },
+            {
+              "operation_id": 14,
+              "name": "in_gains",
+              "type": "const std::vector<AudioGainConfigInfo>&",
+              "default": null,
+              "kind": "in",
+              "position": 1,
+              "ea_guid": "{8E6CAD29-5C93-59FF-BE02-B72BABFF03DC}"
+            }
+          ]
+        },
+        {
+          "operation_id": 15,
+          "object_id": 16,
+          "name": "setBalanceTowardRight",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "// Generate the adb logs, in success/failure and error case.\r\nFUNCTION setBalanceTowardRight(value: float) RETURNS ScopedAStatus\r\n\r\n    // Create parameter object\r\n    param = new VendorParameter()\r\n    param.id = \"balance\"\r\n    \r\n\t// Set parameter value as parcelable Float\r\n    IF param.ext.setParcelable(Float{value}) != SUCCESS THEN\r\n        RETURN error status (ILLEGAL_ARGUMENT)\r\n\t\r\n\t// Send parameter to audio HAL\r\n    IF setAudioParameter({param}) != SUCCESS THEN\r\n        RETURN error status (SERVICE_SPECIFIC_ERROR)\r\n    \r\n\t// Success\r\n    RETURN ok status\r\n\r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{A92D4CF0-E64F-B9F9-985C-0BB87E35FDA4}",
+          "parameters": [
+            {
+              "operation_id": 15,
+              "name": "in_value",
+              "type": "float",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{A2194512-0BEB-8713-B8EF-5E84187C753C}"
+            }
+          ]
+        },
+        {
+          "operation_id": 16,
+          "object_id": 16,
+          "name": "setFadeTowardFront",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "// Generate the adb logs, in success/failure and error case if requried print the parameters.\r\nFUNCTION setFadeTowardFront(value: float) RETURNS ScopedAStatus\r\n\r\n    IF value < -1.0 OR value > 1.0 THEN\r\n        RETURN error status (ILLEGAL_ARGUMENT)\r\n\r\n    // Create parameter object\r\n    param = new VendorParameter()\r\n    param.id = \"fader\"\r\n    \r\n\t// Set parameter value as parcelable Float\r\n    IF param.ext.setParcelable(Float{value}) != SUCCESS THEN\r\n        RETURN error status (ILLEGAL_ARGUMENT)\r\n\t\r\n\t// Send parameter to audio HAL\r\n    IF setAudioParameter({param}) != SUCCESS THEN\r\n        RETURN error status (SERVICE_SPECIFIC_ERROR)\r\n    \r\n\t// Success\r\n    RETURN ok status\r\n\r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{851969DE-F107-883C-A214-63E353E77AD8}",
+          "parameters": [
+            {
+              "operation_id": 16,
+              "name": "in_value",
+              "type": "float",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{97B71917-ED0C-998D-8CCF-F9A9D0A93BD8}"
+            }
+          ]
+        },
+        {
+          "operation_id": 17,
+          "object_id": 16,
+          "name": "onAudioFocusChangeWithMetaData",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{95C158B7-0B05-B3F8-8DEC-7BFCC256328E}",
+          "parameters": [
+            {
+              "operation_id": 17,
+              "name": "in_playbackTrackMetadata",
+              "type": "const PlaybackTrackMetadata&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{B21962F6-8FDA-4D40-9764-C0848254C788}"
+            },
+            {
+              "operation_id": 17,
+              "name": "in_zoneId",
+              "type": "int",
+              "default": null,
+              "kind": "in",
+              "position": 1,
+              "ea_guid": "{9BC3E1CA-40D5-BB0E-993A-EB1978F66C91}"
+            },
+            {
+              "operation_id": 17,
+              "name": "in_focusChange",
+              "type": "AudioFocusChange",
+              "default": null,
+              "kind": "in",
+              "position": 2,
+              "ea_guid": "{BBA833A5-DCC7-B2AC-B090-5F3EED913B73}"
+            }
+          ]
+        },
+        {
+          "operation_id": 18,
+          "object_id": 16,
+          "name": "onDevicesToMuteChange",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{BD92C513-A40A-A769-AB46-29BC3755D097}",
+          "parameters": [
+            {
+              "operation_id": 18,
+              "name": "in_mutingInfos",
+              "type": "const std::vector<MutingInfo>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{B8CD4116-05F2-F293-8219-CD02F1356946}"
+            }
+          ]
+        },
+        {
+          "operation_id": 19,
+          "object_id": 16,
+          "name": "onDevicesToDuckChange",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{AA06D610-583D-FC50-8AC7-75C5CE5A9593}",
+          "parameters": [
+            {
+              "operation_id": 19,
+              "name": "in_duckingInfos",
+              "type": "const std::vector<DuckingInfo>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{8C3AB3D5-7FC5-FBC5-96C5-ED1F177A38A0}"
+            }
+          ]
+        },
+        {
+          "operation_id": 21,
+          "object_id": 16,
+          "name": "setModuleChangeCallback",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B067C1D2-9775-3B78-8557-7D61E66974FA}",
+          "parameters": [
+            {
+              "operation_id": 21,
+              "name": "in_callback",
+              "type": "const std::shared_ptr<IModuleChangeCallback>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{ACBBA474-C1DD-E608-8441-0DA8E2B933B2}"
+            }
+          ]
+        },
+        {
+          "operation_id": 20,
+          "object_id": 16,
+          "name": "onAudioFocusChange",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{ACF400F3-4E82-4983-9FEB-0242280B18EB}",
+          "parameters": [
+            {
+              "operation_id": 20,
+              "name": "in_usage",
+              "type": "const std::string&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{ADBE78B7-EFEB-C707-828B-F3B7433C8676}"
+            },
+            {
+              "operation_id": 20,
+              "name": "in_zoneId",
+              "type": "int",
+              "default": null,
+              "kind": "in",
+              "position": 1,
+              "ea_guid": "{85AE6B90-D6F6-BB65-BECD-832EB6311657}"
+            },
+            {
+              "operation_id": 20,
+              "name": "in_focuChange",
+              "type": "AudioFocusChange",
+              "default": null,
+              "kind": "in",
+              "position": 2,
+              "ea_guid": "{93987028-9757-94AA-A760-026E0A0E7E99}"
+            }
+          ]
+        },
+        {
+          "operation_id": 22,
+          "object_id": 16,
+          "name": "clearModuleChangeCallback",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B4B237C0-9873-B789-AD46-BB427009FAED}",
+          "parameters": []
+        },
+        {
+          "operation_id": 23,
+          "object_id": 16,
+          "name": "init",
+          "scope": "Public",
+          "return_type": "::android::status_t",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{9948BA51-8BD6-58DA-BFE7-B0FCCA3C3969}",
+          "parameters": []
+        },
+        {
+          "operation_id": 24,
+          "object_id": 16,
+          "name": "setAudioParameter",
+          "scope": "Public",
+          "return_type": "::android::status_t",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "// Generate the adb logs, in success/failure and error case if requried print the parameters.\r\nFUNCTION setAudioParameter(parameters: vector<VendorParameter>) RETURNS status_t\r\n    \r\n    // Check if AudioModuleHalClient is initialized\r\n    IF mAudioModuleHalClient == NULL THEN\r\n        RETURN UNKNOWN_ERROR\r\n    \r\n    // Send parameters to audio module HAL\r\n    status = mAudioModuleHalClient->setAudioModuleParameter(parameters, false)\r\n    \r\n    // Check if operation succeeded\r\n    IF status != SUCCESS THEN\r\n        RETURN UNKNOWN_ERROR\r\n    \r\n    // Success\r\n    RETURN SUCCESS\r\n    \r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{9EE93412-86DC-3C56-B956-17BD68ADBB31}",
+          "parameters": [
+            {
+              "operation_id": 24,
+              "name": "in_parameter",
+              "type": "const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{AC192C4D-8A4D-60C1-B9AE-0F94ADBD3E66}"
+            }
+          ]
+        },
+        {
+          "operation_id": 25,
+          "object_id": 16,
+          "name": "handleDuckingStateChange",
+          "scope": "Private",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "// -------------------------------------------------\r\n// STRUCT DEFINITIONS\r\n// -------------------------------------------------\r\nSTRUCT DuckingVendorParam:\r\n    string key                      // e.g. \"vendor.audio.duck.<deviceAddress>\"\r\n    string deviceAddress\r\n    string duckState                // \"DUCK\" or \"UNDUCK\"\r\n    list<FocusInfo> focusInfoList\r\n\r\nSTRUCT FocusInfo:\r\n    string usage\r\n    string contentType\r\n    string tags\r\n\r\n// VendorParameter is the AIDL type expected by setAudioParameter()\r\n// struct VendorParameter { string id; ParcelableHolder value; }\r\n\r\nCONST DEFAULT_ZONE_ID = 0   // zoneId is always 0 in this system\r\n\r\n\r\nFUNCTION onDeviceToDuckChange(duckingInfoList):\r\n\r\n    IF duckingInfoList is empty:\r\n        LOG \"no ducking info received\"\r\n        RETURN\r\n\r\n    finalVendorParamList = empty list<VendorParameter>\r\n\r\n    FOR EACH duckingInfo IN duckingInfoList:\r\n\r\n        // Sanity check -- not strictly needed since zoneId is always 0,\r\n        // but useful as a guard in case upstream ever changes\r\n        IF duckingInfo.zoneId != DEFAULT_ZONE_ID:\r\n            LOG \"unexpected zoneId=\" + duckingInfo.zoneId + \", expected 0. Skipping.\"\r\n            CONTINUE to next duckingInfo\r\n\r\n        devicesToDuck       = duckingInfo.deviceAddressesToDuck\r\n        devicesToUnduck     = duckingInfo.deviceAddressesToUnduck\r\n        usagesHoldingFocus  = duckingInfo.usagesHoldingFocus\r\n        metadataList        = duckingInfo.playbackMetaDataHoldingFocus   // nullable\r\n\r\n        // -------------------------------------------------\r\n        // STEP 1: Build device -> duck/unduck state map\r\n        // -------------------------------------------------\r\n        deviceStateMap = empty map\r\n\r\n        FOR EACH addr IN devicesToDuck:\r\n            deviceStateMap[addr] = \"DUCK\"\r\n\r\n        FOR EACH addr IN devicesToUnduck:\r\n            deviceStateMap[addr] = \"UNDUCK\"\r\n\r\n        IF deviceStateMap is empty:\r\n            LOG \"nothing to duck/unduck\"\r\n            CONTINUE to next duckingInfo\r\n\r\n        // -------------------------------------------------\r\n        // STEP 2: Extract usage/contentType/tags from metadata\r\n        // -------------------------------------------------\r\n        focusInfoList = empty list<FocusInfo>\r\n\r\n        IF metadataList is NOT null:\r\n            FOR EACH meta IN metadataList:\r\n                info = new FocusInfo\r\n                info.usage       = meta.usage\r\n                info.contentType = meta.contentType\r\n                info.tags        = join(meta.tags, \";\")\r\n                APPEND info to focusInfoList\r\n        ELSE:\r\n            FOR EACH usage IN usagesHoldingFocus:\r\n                info = new FocusInfo\r\n                info.usage       = usage\r\n                info.contentType = \"UNKNOWN\"\r\n                info.tags        = \"\"\r\n                APPEND info to focusInfoList\r\n\r\n        // -------------------------------------------------\r\n        // STEP 3: Build DuckingVendorParam structs (one per device)\r\n        // -------------------------------------------------\r\n        FOR EACH (deviceAddress, state) IN deviceStateMap:\r\n\r\n            duckParam = new DuckingVendorParam\r\n            duckParam.key           = duck_Parameter   // no zoneId needed in key\r\n            duckParam.deviceAddress = deviceAddress\r\n            duckParam.duckState     = state\r\n            duckParam.focusInfoList = focusInfoList\r\n\r\n            // -------------------------------------------------\r\n            // STEP 3b: Serialize DuckingVendorParam -> VendorParameter\r\n            // -------------------------------------------------\r\n            vendorParam = new VendorParameter\r\n            vendorParam.id    = duckParam.key\r\n            vendorParam.value = serializeToParcelableHolder(duckParam)\r\n\r\n            APPEND vendorParam to finalVendorParamList\r\n\r\n    END FOR   // end duckingInfo loop\r\n\r\n    // -------------------------------------------------\r\n    // STEP 4: Single call to setAudioParameter with all VendorParameters\r\n    // -------------------------------------------------\r\n    IF finalVendorParamList is empty:\r\n        LOG \"no vendor params to set, skipping HAL call\"\r\n        RETURN\r\n\r\n    IF audioModuleHalClient is null OR NOT connected:\r\n        LOG \"AudioModuleHalClient not available, cannot set params\"\r\n        RETURN\r\n\r\n    status = audioModuleHalClient->setAudioParameter(finalVendorParamList)\r\n\r\n    IF status != OK:\r\n        LOG \"setAudioParameter failed, error=\" + status\r\n    ELSE:\r\n        LOG \"setAudioParameter success, count=\" + finalVendorParamList.size()\r\n\r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{93A3C1CE-557B-68E2-8752-8E7C242CCF6A}",
+          "parameters": [
+            {
+              "operation_id": 25,
+              "name": "duckingInfo",
+              "type": "const std::vector<DuckingInfo>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{85721E1B-27ED-5C81-95E1-72CE2CCEB3BD}"
+            }
+          ]
+        }
+      ],
+      "generalizations": [],
+      "realizations": [],
+      "uses": []
+    },
+    "17": {
+      "object_id": 17,
+      "name": "AudioModuleHalClient",
+      "object_type": "Class",
+      "stereotype": null,
+      "ea_guid": "{9A3279D5-2BCD-C8E8-9186-0621F2D6B895}",
+      "package_id": 9,
+      "note": null,
+      "visibility": null,
+      "abstract": "0",
+      "author": "BDAN1KOR",
+      "created_date": "2026-05-28 15:43:02",
+      "modified_date": "2026-07-29 22:43:51",
+      "attributes": [],
+      "operations": [
+        {
+          "operation_id": 29,
+          "object_id": 17,
+          "name": "setAudioModuleParameter",
+          "scope": "Public",
+          "return_type": "::android::status_t",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "// Generate the adb logs, in success/failure and error case if requried print the parameters.\r\n// Acquire mutex lock when it's requried for thread safety\r\n\r\nFUNCTION setAudioModuleParameter(params: vector<VendorParameter>, isAsync: bool) RETURNS status_t\r\n\r\n    // Validate AudioModule is initialized\r\n    IF mAudioModule == NULL THEN\r\n        RETURN UNKNOWN_ERROR\r\n    \r\n    // Send vendor parameters to Audio HAL (sync or async mode)\r\n    status = mAudioModule->setVendorParameters(params, isAsync)\r\n    \r\n    // Check if AIDL call succeeded\r\n    IF status != OK THEN\r\n        RETURN UNKNOWN_ERROR\r\n\r\n    // Success\r\n    RETURN OK\r\n    \r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{AC8315B3-0A8F-AE1A-96FB-6ED466123720}",
+          "parameters": [
+            {
+              "operation_id": 29,
+              "name": "parameters",
+              "type": "const std::vector<VendorParameter>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{B0DB0191-364C-9D64-A13E-B37CCAC8C53F}"
+            },
+            {
+              "operation_id": 29,
+              "name": "isAsync",
+              "type": "boolean",
+              "default": null,
+              "kind": "in",
+              "position": 1,
+              "ea_guid": "{93DCAF09-715E-F6A0-9648-A4D2E8AF305A}"
+            }
+          ]
+        },
+        {
+          "operation_id": 30,
+          "object_id": 17,
+          "name": "onAudioModuleDied",
+          "scope": "Private",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{88777430-6B39-7D50-9650-AED31FFA590A}",
+          "parameters": []
+        },
+        {
+          "operation_id": 31,
+          "object_id": 17,
+          "name": "connectToAudioModuleLocked",
+          "scope": "Private",
+          "return_type": "boolean",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{A3E45004-3D23-FD98-84ED-C7F4340BF054}",
+          "parameters": [
+            {
+              "operation_id": 31,
+              "name": "binder",
+              "type": "ndk::SpAIBinder",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{923A66C3-9C4F-605E-A4EB-B4F01EF1352B}"
+            }
+          ]
+        },
+        {
+          "operation_id": 32,
+          "object_id": 17,
+          "name": "disconnectFromAudioModuleLocked",
+          "scope": "Private",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{A11CFDDC-81BD-B296-A299-94AD37D02CF0}",
+          "parameters": []
+        },
+        {
+          "operation_id": 33,
+          "object_id": 17,
+          "name": "getService",
+          "scope": "Public",
+          "return_type": "spAIBinder",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": "1",
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{9A6F8CB1-1F7B-7E80-84A0-64BCC4CCC9E6}",
+          "parameters": []
+        },
+        {
+          "operation_id": 34,
+          "object_id": 17,
+          "name": "AudioModuleHalClient",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{99BFAEDA-33E0-3EDC-9AFA-7DB03D0E7138}",
+          "parameters": [
+            {
+              "operation_id": 34,
+              "name": "binder",
+              "type": "ndk::SpAIBinder",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{A2CEADDD-26C5-DF2B-B5DC-D2D0A5C01470}"
+            }
+          ]
+        },
+        {
+          "operation_id": 35,
+          "object_id": 17,
+          "name": "~AudioModuleHalClient",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{93152228-7CA9-CC03-82D0-340F66BE12AE}",
+          "parameters": []
+        }
+      ],
+      "generalizations": [],
+      "realizations": [],
+      "uses": []
+    },
+    "18": {
+      "object_id": 18,
+      "name": "AudioGainCallbackHandler",
+      "object_type": "Class",
+      "stereotype": null,
+      "ea_guid": "{A596F797-4739-99FE-AC7D-1E959471CC18}",
+      "package_id": 9,
+      "note": null,
+      "visibility": null,
+      "abstract": "0",
+      "author": "BDAN1KOR",
+      "created_date": "2026-05-28 16:21:53",
+      "modified_date": "2026-07-05 18:29:47",
+      "attributes": [],
+      "operations": [
+        {
+          "operation_id": 37,
+          "object_id": 18,
+          "name": "registerCallback",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "// add requried logs\r\nFUNCTION registerCallback(callback):\r\n    \r\n    // Validation: Check if callback is null\r\n    IF callback IS NULL:\r\n        RETURN error_status\r\n    END IF\r\n    \r\n    // Thread safety: Acquire mutex lock\r\n    LOCK mCallbacksMutex\r\n    \r\n    // Handle existing callback replacement\r\n    IF mAudioGainCallback EXISTS:\r\n        mAudioGainCallback.release()  // Clear old callback\r\n    END IF\r\n    \r\n    // Register new callback\r\n    mAudioGainCallback = callback\r\n    \r\n    // Notify system about gain availability\r\n    status = setParameterForGainAvailability(true)\r\n    \r\n    // Check if notification succeeded\r\n    IF status IS NOT OK:\r\n    END IF\r\n    \r\n    // Release mutex lock (automatic with lock_guard)\r\n    UNLOCK mCallbacksMutex\r\n    \r\n    RETURN success_status()\r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{BA0C0C6A-27B0-B481-ADA2-AC5E5E778A40}",
+          "parameters": [
+            {
+              "operation_id": 37,
+              "name": "callback",
+              "type": "const std::shared_ptr<IAudioGainCallback>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{BCCE703A-CAEB-B409-BEC0-C000994A7E38}"
+            }
+          ]
+        },
+        {
+          "operation_id": 38,
+          "object_id": 18,
+          "name": "unregisterCallback",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B8D4C25C-D8BF-AA7B-99C4-AD701AE27355}",
+          "parameters": [
+            {
+              "operation_id": 38,
+              "name": "callback",
+              "type": "const std::shared_ptr<IAudioGainCallback>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{92446176-4E5A-D63F-9A3B-B0FDC369B6DD}"
+            }
+          ]
+        },
+        {
+          "operation_id": 39,
+          "object_id": 18,
+          "name": "notifyAudioDeviceGainsChanged",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "//print requried loga\r\nFUNCTION notifyAudioDeviceGainsChanged(reasons, gains):\r\n    \r\n    // Log function entry with parameter counts\r\n    \r\n    // Thread safety: Acquire mutex lock\r\n    \r\n    // Check if any callback is registered\r\n    IF mAudioGainCallback IS NULL:\r\n        UNLOCK mutex\r\n        RETURN success_status()  // Not an error condition\r\n    END IF\r\n    \r\n    // Invoke the registered callback\r\n    status = mAudioGainCallback.onAudioDeviceGainsChanged(reasons, gains)\r\n    \r\n    // Handle callback execution result\r\n    IF status IS NOT OK:\r\n        \r\n        // Check if callback is dead (crashed or disconnected)\r\n        IF status.getExceptionCode() == TRANSACTION_FAILED:\r\n            mAudioGainCallback.release()  // Clean up dead callback\r\n        END IF\r\n    ELSE:\r\n       //print Successfully notified callback\r\n    END IF\r\n    \r\n    // Release mutex lock (automatic with lock_guard)\r\n    UNLOCK\r\n    \r\n    RETURN status\r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{9B112AE7-F290-1F43-8026-80E91D0CA426}",
+          "parameters": [
+            {
+              "operation_id": 39,
+              "name": "gains",
+              "type": "const std::vector<AudioGainConfigInfo>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{B37FDDF9-765E-0459-8E7B-8E01EF361CDC}"
+            },
+            {
+              "operation_id": 39,
+              "name": "reasons",
+              "type": "const std::vector<Reasons>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{AE7685A4-FB87-268C-89C4-514B615A536E}"
+            }
+          ]
+        },
+        {
+          "operation_id": 40,
+          "object_id": 18,
+          "name": "clearCallback",
+          "scope": "Public",
+          "return_type": "ndk::ScopedAStatus",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{BD3A3C85-CCD2-6694-AAF7-340A14B3844C}",
+          "parameters": []
+        },
+        {
+          "operation_id": 41,
+          "object_id": 18,
+          "name": "validateGainChangeInput",
+          "scope": "Private",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{858BE06F-50BA-4371-AAC3-8934385E8C04}",
+          "parameters": [
+            {
+              "operation_id": 41,
+              "name": "gains",
+              "type": "const std::vector<AudioGainConfigInfo>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{9CADA38F-6B70-DDBB-A62E-5F9F29EBBA99}"
+            },
+            {
+              "operation_id": 41,
+              "name": "reasons",
+              "type": "const std::vector<Reasons>&",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{88911CDA-5833-7794-ABE1-153107DA36B1}"
+            }
+          ]
+        },
+        {
+          "operation_id": 42,
+          "object_id": 18,
+          "name": "setParameterForGainAvailability",
+          "scope": "Private",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": "// kAudioGainAvailabilityParam has defined as AudioGainAvailability constexpr\r\n// add requried logs and handle return errors\r\n-------------------------------------\r\nFUNCTION setParameterForGainAvailability(isAvailable):\r\n    // Validation: Check if HAL client is initialized\r\n    IF mAudioModuleHalClient IS NULL:\r\n        RETURN error_status\r\n    END IF\r\n    \r\n    // Create vendor parameter object\r\n    parameter = new VendorParameter()\r\n    parameter.id = kAudioGainAvailabilityParam\r\n    \r\n    // Set parameter value (serialize boolean)\r\n    IF parameter.ext.setParcelable(Boolean{isAvailable}) FAILS:\r\n        RETURN error_status\r\n    END IF\r\n    \r\n    // Send parameter to Audio HAL\r\n    IF mAudioModuleHalClient.setAudioModuleParameter([parameter], true) FAILS:\r\n        RETURN error_status\r\n    END IF\r\n    \r\n    // Log successful completion\r\n    \r\n    RETURN success_status()\r\nEND FUNCTION",
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{94C0F7CB-BF8A-79FF-8356-07B9AF181A40}",
+          "parameters": [
+            {
+              "operation_id": 42,
+              "name": "isAvailable",
+              "type": "boolean",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{8B19419C-FC97-F466-ADF7-3649D468BB1E}"
+            }
+          ]
+        },
+        {
+          "operation_id": 43,
+          "object_id": 18,
+          "name": "AudioGainCallbackHandler",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{AC8E6813-5D07-8C26-9D00-1902AA1EDD8E}",
+          "parameters": [
+            {
+              "operation_id": 43,
+              "name": "audioModuleClient",
+              "type": "std::shared_ptr<AudioModuleHalClient>",
+              "default": null,
+              "kind": "in",
+              "position": 0,
+              "ea_guid": "{8C59D05C-2A4F-D107-A579-73F3FF27399F}"
+            }
+          ]
+        },
+        {
+          "operation_id": 44,
+          "object_id": 18,
+          "name": "~AudioGainCallbackHandler",
+          "scope": "Public",
+          "return_type": "void",
+          "return_array": null,
+          "stereotype": null,
+          "is_static": null,
+          "concurrency": "Sequential",
+          "notes": null,
+          "behaviour": null,
+          "is_abstract": null,
+          "code": null,
+          "ea_guid": "{B7A6C95C-F957-40F9-AE3C-D461226031AD}",
+          "parameters": []
+        }
+      ],
+      "generalizations": [],
+      "realizations": [],
+      "uses": []
+    }
+  },
+  "diagrams": {
+    "1": {
+      "diagram_id": 1,
+      "name": "AudioControl",
+      "diagram_type": "CompositeStructure",
+      "package_id": 2,
+      "ea_guid": "{BB88CD7F-404D-78B2-BF58-FF30235B9F95}",
+      "objects": [
+        {
+          "object_id": 13,
+          "name": "IAudioControl",
+          "sequence": 8,
+          "rect": [
+            239,
+            -314,
+            1008,
+            -512
+          ]
+        },
+        {
+          "object_id": 16,
+          "name": "AudioControl",
+          "sequence": 7,
+          "rect": [
+            1087,
+            -310,
+            1609,
+            -528
+          ]
+        },
+        {
+          "object_id": 17,
+          "name": "AudioModuleHalClient",
+          "sequence": 6,
+          "rect": [
+            1091,
+            -576,
+            1653,
+            -703
+          ]
+        },
+        {
+          "object_id": 27,
+          "name": "CarAudioFrameWork",
+          "sequence": 5,
+          "rect": [
+            423,
+            0,
+            725,
+            -68
+          ]
+        },
+        {
+          "object_id": 15,
+          "name": "IAudioGainCallback",
+          "sequence": 4,
+          "rect": [
+            601,
+            -151,
+            903,
+            -241
+          ]
+        },
+        {
+          "object_id": 18,
+          "name": "AudioGainCallbackHandler",
+          "sequence": 3,
+          "rect": [
+            1091,
+            -126,
+            1653,
+            -266
+          ]
+        },
+        {
+          "object_id": 7,
+          "name": "Audio HAL",
+          "sequence": 9,
+          "rect": [
+            222,
+            -753,
+            1682,
+            -991
+          ]
+        },
+        {
+          "object_id": 9,
+          "name": "AudioControl HAL",
+          "sequence": 10,
+          "rect": [
+            214,
+            -112,
+            1682,
+            -733
+          ]
+        }
+      ],
+      "links": [
+        {
+          "diagram_id": 1,
+          "connector_id": 1,
+          "geometry": "EDGE=4;EX=99;EY=9;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;",
+          "style": "Mode=3;Color=-1;LWidth=0;SOID=9B6214B3;EOID=4C5BFB55;",
+          "hidden": 0
+        },
+        {
+          "diagram_id": 1,
+          "connector_id": 6,
+          "geometry": "SX=0;SY=0;EX=0;EY=0;EDGE=4;$LLB=;LLT=;LMT=CX=58:CY=14:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=CX=31:CY=14:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;",
+          "style": "Mode=3;Color=-1;LWidth=0;SOID=D5F79B1D;EOID=8AF23AA4;",
+          "hidden": 0
+        },
+        {
+          "diagram_id": 1,
+          "connector_id": 7,
+          "geometry": "SX=104;SY=-33;EX=-74;EY=44;EDGE=3;$LLB=;LLT=;LMT=CX=198:CY=27:OX=68:OY=-9:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LMB=;LRT=;LRB=;IRHS=;ILHS=;",
+          "style": "Mode=3;Color=-1;LWidth=0;SOID=DC64363E;EOID=8AF23AA4;",
+          "hidden": 0
+        },
+        {
+          "diagram_id": 1,
+          "connector_id": 8,
+          "geometry": "SX=-14;SY=100;EX=-38;EY=-69;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;",
+          "style": "Mode=3;Color=-1;LWidth=0;SOID=9B6214B3;EOID=D5F79B1D;",
+          "hidden": 0
+        },
+        {
+          "diagram_id": 1,
+          "connector_id": 9,
+          "geometry": "SX=-6;SY=-106;EX=-32;EY=63;EDGE=3;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;",
+          "style": "Mode=3;Color=-1;LWidth=0;SOID=9B6214B3;EOID=B3C383F8;",
+          "hidden": 0
+        },
+        {
+          "diagram_id": 1,
+          "connector_id": 10,
+          "geometry": "SX=-109;SY=-33;EX=-158;EY=98;EDGE=3;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;",
+          "style": "Mode=3;Color=-1;LWidth=0;SOID=DC64363E;EOID=4C5BFB55;",
+          "hidden": 0
+        },
+        {
+          "diagram_id": 1,
+          "connector_id": 29,
+          "geometry": "SX=251;SY=9;EX=250;EY=32;EDGE=3;$LLB=;LLT=;LMT=;LMB=CX=25:CY=14:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;",
+          "style": "Mode=3;Color=-1;LWidth=0;SOID=D5F79B1D;EOID=B3C383F8;",
+          "hidden": 0
+        }
+      ],
+      "messages": []
+    },
+    "8": {
+      "diagram_id": 8,
+      "name": "onAudioDeviceGainsChanged",
+      "diagram_type": "Sequence",
+      "package_id": 6,
+      "ea_guid": "{9E291FF4-707E-B4C6-A273-CAF598835C68}",
+      "objects": [
+        {
+          "object_id": 16,
+          "name": "AudioControl",
+          "sequence": 4,
+          "rect": [
+            282,
+            -50,
+            372,
+            -390
+          ]
+        },
+        {
+          "object_id": 18,
+          "name": "AudioGainCallbackHandler",
+          "sequence": 3,
+          "rect": [
+            508,
+            -50,
+            620,
+            -390
+          ]
+        },
+        {
+          "object_id": 15,
+          "name": "IAudioGainCallback",
+          "sequence": 1,
+          "rect": [
+            750,
+            -50,
+            839,
+            -390
+          ]
+        }
+      ],
+      "links": [],
+      "messages": [
+        {
+          "connector_id": 6,
+          "name": "NotifyCallBack",
+          "connector_type": "Abstraction",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 15,
+          "end_object_name": "IAudioGainCallback"
+        },
+        {
+          "connector_id": 8,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 18,
+          "name": "AudioGainCallbackHandler(std::shared_ptr<AudioModuleHalClient>)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 19,
+          "name": "unique_ptr<AudioGainCallbackHandler>",
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 22,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 26,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 32,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 35,
+          "name": "registerCallback(const std::shared_ptr<IAudioGainCallback>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 36,
+          "name": "setParameterForGainAvailability(boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 39,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 40,
+          "name": "notifyAudioDeviceGainsChanged(const std::vector<AudioGainConfigInfo>&, const std::vector<Reasons>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 41,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 44,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 51,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 54,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 57,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 64,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 70,
+          "name": "onAudioDeviceGainsChanged(in Reasons[], in AudioGainConfigInfo[])",
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 15,
+          "end_object_name": "IAudioGainCallback"
+        },
+        {
+          "connector_id": 71,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 15,
+          "start_object_name": "IAudioGainCallback",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        }
+      ]
+    },
+    "3": {
+      "diagram_id": 3,
+      "name": "audioControl_HAL_sequence",
+      "diagram_type": "Sequence",
+      "package_id": 6,
+      "ea_guid": "{8B8751A6-9F1C-43BB-B442-4E7A83B7BFE6}",
+      "objects": [
+        {
+          "object_id": 20,
+          "name": "main",
+          "sequence": 8,
+          "rect": [
+            55,
+            -50,
+            146,
+            -724
+          ]
+        },
+        {
+          "object_id": 16,
+          "name": "AudioControl",
+          "sequence": 7,
+          "rect": [
+            345,
+            -50,
+            435,
+            -724
+          ]
+        },
+        {
+          "object_id": 17,
+          "name": "AudioModuleHalClient",
+          "sequence": 6,
+          "rect": [
+            515,
+            -50,
+            617,
+            -724
+          ]
+        },
+        {
+          "object_id": 18,
+          "name": "AudioGainCallbackHandler",
+          "sequence": 5,
+          "rect": [
+            674,
+            -50,
+            786,
+            -724
+          ]
+        },
+        {
+          "object_id": 31,
+          "name": "AServiceManager",
+          "sequence": 4,
+          "rect": [
+            886,
+            -50,
+            996,
+            -724
+          ]
+        },
+        {
+          "object_id": 32,
+          "name": null,
+          "sequence": 3,
+          "rect": [
+            227,
+            -361,
+            375,
+            -393
+          ]
+        },
+        {
+          "object_id": 33,
+          "name": null,
+          "sequence": 2,
+          "rect": [
+            237,
+            -446,
+            393,
+            -478
+          ]
+        },
+        {
+          "object_id": 34,
+          "name": "alt",
+          "sequence": 1,
+          "rect": [
+            61,
+            -587,
+            177,
+            -635
+          ]
+        }
+      ],
+      "links": [],
+      "messages": [
+        {
+          "connector_id": 8,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 9,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 11,
+          "name": "main()",
+          "connector_type": "Sequence",
+          "start_object_id": 20,
+          "start_object_name": "main",
+          "end_object_id": 20,
+          "end_object_name": "main"
+        },
+        {
+          "connector_id": 12,
+          "name": "make<AudioControl>",
+          "connector_type": "Sequence",
+          "start_object_id": 20,
+          "start_object_name": "main",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 13,
+          "name": "audiocontrol",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 20,
+          "end_object_name": "main"
+        },
+        {
+          "connector_id": 14,
+          "name": "init()",
+          "connector_type": "Sequence",
+          "start_object_id": 20,
+          "start_object_name": "main",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 15,
+          "name": "::android::OK",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 20,
+          "end_object_name": "main"
+        },
+        {
+          "connector_id": 16,
+          "name": "AudioModuleHalClient(ndk::SpAIBinder)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 17,
+          "name": "shared_ptr<AudioModuleHalClient>",
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 18,
+          "name": "AudioGainCallbackHandler(std::shared_ptr<AudioModuleHalClient>)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 19,
+          "name": "unique_ptr<AudioGainCallbackHandler>",
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 20,
+          "name": "AServiceManager_addService(AIBinder*, const char*)",
+          "connector_type": "Sequence",
+          "start_object_id": 20,
+          "start_object_name": "main",
+          "end_object_id": 31,
+          "end_object_name": "AServiceManager"
+        },
+        {
+          "connector_id": 21,
+          "name": "status",
+          "connector_type": "Sequence",
+          "start_object_id": 31,
+          "start_object_name": "AServiceManager",
+          "end_object_id": 20,
+          "end_object_name": "main"
+        },
+        {
+          "connector_id": 22,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 23,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 25,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 26,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 27,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 28,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 29,
+          "name": null,
+          "connector_type": "Usage",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 32,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 33,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 34,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 35,
+          "name": "registerCallback(const std::shared_ptr<IAudioGainCallback>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 36,
+          "name": "setParameterForGainAvailability(boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 37,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 38,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 39,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 40,
+          "name": "notifyAudioDeviceGainsChanged(const std::vector<AudioGainConfigInfo>&, const std::vector<Reasons>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 41,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 44,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 45,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 47,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 50,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 51,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 53,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 54,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 57,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 58,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 60,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 63,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 64,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 66,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        }
+      ]
+    },
+    "4": {
+      "diagram_id": 4,
+      "name": "OnDevicesDuckChanged",
+      "diagram_type": "Sequence",
+      "package_id": 6,
+      "ea_guid": "{8C2EA81E-9FA7-6332-B3BB-DFA587C70B00}",
+      "objects": [
+        {
+          "object_id": 16,
+          "name": "AudioControl",
+          "sequence": 2,
+          "rect": [
+            244,
+            -50,
+            334,
+            -392
+          ]
+        },
+        {
+          "object_id": 17,
+          "name": "AudioModuleHalClient",
+          "sequence": 1,
+          "rect": [
+            414,
+            -50,
+            535,
+            -392
+          ]
+        }
+      ],
+      "links": [],
+      "messages": [
+        {
+          "connector_id": 9,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 16,
+          "name": "AudioModuleHalClient(ndk::SpAIBinder)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 17,
+          "name": "shared_ptr<AudioModuleHalClient>",
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 22,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 23,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 25,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 26,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 27,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 28,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 32,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 33,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 34,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 44,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 45,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 47,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 50,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 51,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 53,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 54,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 57,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 58,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 60,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 63,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 64,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 66,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        }
+      ]
+    },
+    "5": {
+      "diagram_id": 5,
+      "name": "setBalanceTowardRight",
+      "diagram_type": "Sequence",
+      "package_id": 6,
+      "ea_guid": "{8765D79D-0D2F-6A47-AC8F-D953AF31F16C}",
+      "objects": [
+        {
+          "object_id": 16,
+          "name": "AudioControl",
+          "sequence": 2,
+          "rect": [
+            291,
+            -50,
+            381,
+            -337
+          ]
+        },
+        {
+          "object_id": 17,
+          "name": "AudioModuleHalClient",
+          "sequence": 1,
+          "rect": [
+            503,
+            -50,
+            619,
+            -337
+          ]
+        }
+      ],
+      "links": [],
+      "messages": [
+        {
+          "connector_id": 9,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 16,
+          "name": "AudioModuleHalClient(ndk::SpAIBinder)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 17,
+          "name": "shared_ptr<AudioModuleHalClient>",
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 22,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 23,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 25,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 26,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 27,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 28,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 32,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 33,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 34,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 44,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 45,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 47,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 50,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 51,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 53,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 54,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 57,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 58,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 60,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 63,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 64,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 66,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        }
+      ]
+    },
+    "6": {
+      "diagram_id": 6,
+      "name": "setFadeTowardFront",
+      "diagram_type": "Sequence",
+      "package_id": 6,
+      "ea_guid": "{9193958B-61D0-4330-AA72-0E33B93EB1DC}",
+      "objects": [
+        {
+          "object_id": 17,
+          "name": "AudioModuleHalClient",
+          "sequence": 1,
+          "rect": [
+            503,
+            -50,
+            619,
+            -318
+          ]
+        },
+        {
+          "object_id": 16,
+          "name": "AudioControl",
+          "sequence": 2,
+          "rect": [
+            291,
+            -50,
+            381,
+            -318
+          ]
+        },
+        {
+          "object_id": 36,
+          "name": "CarAudioService",
+          "sequence": 3,
+          "rect": [
+            95,
+            -50,
+            185,
+            -318
+          ]
+        }
+      ],
+      "links": [],
+      "messages": [
+        {
+          "connector_id": 9,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 16,
+          "name": "AudioModuleHalClient(ndk::SpAIBinder)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 17,
+          "name": "shared_ptr<AudioModuleHalClient>",
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 22,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 23,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 25,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 26,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 27,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 28,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 30,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 36,
+          "end_object_name": "CarAudioService"
+        },
+        {
+          "connector_id": 31,
+          "name": "setFadeTowardFront(float)",
+          "connector_type": "Sequence",
+          "start_object_id": 36,
+          "start_object_name": "CarAudioService",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 32,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 33,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 34,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 44,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 45,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 47,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 50,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 51,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 53,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 54,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 57,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 58,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 60,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 63,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 64,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 66,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        }
+      ]
+    },
+    "7": {
+      "diagram_id": 7,
+      "name": "registerGainCallback",
+      "diagram_type": "Sequence",
+      "package_id": 6,
+      "ea_guid": "{A4A89505-0B34-677C-B521-71B7C591266C}",
+      "objects": [
+        {
+          "object_id": 16,
+          "name": "AudioControl",
+          "sequence": 3,
+          "rect": [
+            134,
+            -50,
+            224,
+            -390
+          ]
+        },
+        {
+          "object_id": 18,
+          "name": "AudioGainCallbackHandler",
+          "sequence": 2,
+          "rect": [
+            398,
+            -50,
+            510,
+            -390
+          ]
+        },
+        {
+          "object_id": 17,
+          "name": "AudioModuleHalClient",
+          "sequence": 1,
+          "rect": [
+            597,
+            -50,
+            687,
+            -390
+          ]
+        }
+      ],
+      "links": [],
+      "messages": [
+        {
+          "connector_id": 8,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 9,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 16,
+          "name": "AudioModuleHalClient(ndk::SpAIBinder)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 17,
+          "name": "shared_ptr<AudioModuleHalClient>",
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 18,
+          "name": "AudioGainCallbackHandler(std::shared_ptr<AudioModuleHalClient>)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 19,
+          "name": "unique_ptr<AudioGainCallbackHandler>",
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 22,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 23,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 25,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 26,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 27,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 28,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 29,
+          "name": null,
+          "connector_type": "Usage",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 32,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 33,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 34,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 35,
+          "name": "registerCallback(const std::shared_ptr<IAudioGainCallback>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 36,
+          "name": "setParameterForGainAvailability(boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 37,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 38,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 39,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 40,
+          "name": "notifyAudioDeviceGainsChanged(const std::vector<AudioGainConfigInfo>&, const std::vector<Reasons>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 18,
+          "end_object_name": "AudioGainCallbackHandler"
+        },
+        {
+          "connector_id": 41,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 18,
+          "start_object_name": "AudioGainCallbackHandler",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 44,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 45,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 47,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 50,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 51,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 53,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 54,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 57,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 58,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 60,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 63,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 64,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 66,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        }
+      ]
+    },
+    "9": {
+      "diagram_id": 9,
+      "name": "OnDeviceToDuck_NaviUseCase",
+      "diagram_type": "Sequence",
+      "package_id": 6,
+      "ea_guid": "{8D5EFFD2-9C92-3EFB-93B6-EE9F82A1F37B}",
+      "objects": [
+        {
+          "object_id": 27,
+          "name": "CarAudioFrameWork",
+          "sequence": 22,
+          "rect": [
+            34,
+            -50,
+            124,
+            -2021
+          ]
+        },
+        {
+          "object_id": 16,
+          "name": "AudioControl",
+          "sequence": 21,
+          "rect": [
+            218,
+            -50,
+            308,
+            -2021
+          ]
+        },
+        {
+          "object_id": 17,
+          "name": "AudioModuleHalClient",
+          "sequence": 9,
+          "rect": [
+            429,
+            -50,
+            519,
+            -2021
+          ]
+        },
+        {
+          "object_id": 38,
+          "name": "OnDeviceToUnDuck",
+          "sequence": 8,
+          "rect": [
+            20,
+            -1064,
+            2436,
+            -2033
+          ]
+        },
+        {
+          "object_id": 39,
+          "name": "onDeviceToDuck",
+          "sequence": 7,
+          "rect": [
+            19,
+            -115,
+            2428,
+            -1050
+          ]
+        },
+        {
+          "object_id": 44,
+          "name": null,
+          "sequence": 6,
+          "rect": [
+            66,
+            -194,
+            239,
+            -368
+          ]
+        },
+        {
+          "object_id": 45,
+          "name": null,
+          "sequence": 5,
+          "rect": [
+            559,
+            -230,
+            739,
+            -286
+          ]
+        },
+        {
+          "object_id": 46,
+          "name": null,
+          "sequence": 4,
+          "rect": [
+            1088,
+            -310,
+            1302,
+            -407
+          ]
+        },
+        {
+          "object_id": 47,
+          "name": null,
+          "sequence": 3,
+          "rect": [
+            1331,
+            -281,
+            1566,
+            -439
+          ]
+        },
+        {
+          "object_id": 48,
+          "name": null,
+          "sequence": 2,
+          "rect": [
+            62,
+            -1143,
+            238,
+            -1212
+          ]
+        },
+        {
+          "object_id": 49,
+          "name": null,
+          "sequence": 1,
+          "rect": [
+            1235,
+            -1328,
+            1485,
+            -1428
+          ]
+        }
+      ],
+      "links": [],
+      "messages": [
+        {
+          "connector_id": 9,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 16,
+          "name": "AudioModuleHalClient(ndk::SpAIBinder)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 17,
+          "name": "shared_ptr<AudioModuleHalClient>",
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 22,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 23,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 25,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 26,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 27,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 28,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 32,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 33,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 34,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 43,
+          "name": "onDevicesToDuckChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 27,
+          "start_object_name": "CarAudioFrameWork",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 44,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 45,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 47,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 48,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 27,
+          "end_object_name": "CarAudioFrameWork"
+        },
+        {
+          "connector_id": 49,
+          "name": "onDevicesToDuckChange(android.hardware.automotive.audiocontrol.DuckingInfo[])",
+          "connector_type": "Sequence",
+          "start_object_id": 27,
+          "start_object_name": "CarAudioFrameWork",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 50,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 51,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 53,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 54,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 55,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 27,
+          "end_object_name": "CarAudioFrameWork"
+        },
+        {
+          "connector_id": 56,
+          "name": "onDevicesToDuckChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 27,
+          "start_object_name": "CarAudioFrameWork",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 57,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 58,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 60,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 61,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 27,
+          "end_object_name": "CarAudioFrameWork"
+        },
+        {
+          "connector_id": 62,
+          "name": "onDevicesToDuckChange(android.hardware.automotive.audiocontrol.DuckingInfo[])",
+          "connector_type": "Sequence",
+          "start_object_id": 27,
+          "start_object_name": "CarAudioFrameWork",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 63,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 64,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 66,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 67,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 27,
+          "end_object_name": "CarAudioFrameWork"
+        }
+      ]
+    },
+    "10": {
+      "diagram_id": 10,
+      "name": "OnDeviceToDuck_and_GainCallback_UseCase",
+      "diagram_type": "Sequence",
+      "package_id": 6,
+      "ea_guid": "{B63A7252-3845-750D-AC6E-9BAE05F953B3}",
+      "objects": [
+        {
+          "object_id": 17,
+          "name": "AudioModuleHalClient",
+          "sequence": 12,
+          "rect": [
+            429,
+            -50,
+            519,
+            -2493
+          ]
+        },
+        {
+          "object_id": 16,
+          "name": "AudioControl",
+          "sequence": 24,
+          "rect": [
+            218,
+            -50,
+            308,
+            -2493
+          ]
+        },
+        {
+          "object_id": 27,
+          "name": "CarAudioFrameWork",
+          "sequence": 25,
+          "rect": [
+            34,
+            -50,
+            124,
+            -2493
+          ]
+        },
+        {
+          "object_id": 42,
+          "name": null,
+          "sequence": 8,
+          "rect": [
+            1807,
+            -855,
+            1940,
+            -896
+          ]
+        },
+        {
+          "object_id": 43,
+          "name": null,
+          "sequence": 7,
+          "rect": [
+            1833,
+            -1964,
+            1975,
+            -2004
+          ]
+        },
+        {
+          "object_id": 44,
+          "name": null,
+          "sequence": 6,
+          "rect": [
+            46,
+            -222,
+            219,
+            -396
+          ]
+        },
+        {
+          "object_id": 45,
+          "name": null,
+          "sequence": 5,
+          "rect": [
+            531,
+            -233,
+            711,
+            -289
+          ]
+        },
+        {
+          "object_id": 46,
+          "name": null,
+          "sequence": 4,
+          "rect": [
+            1089,
+            -304,
+            1303,
+            -401
+          ]
+        },
+        {
+          "object_id": 47,
+          "name": null,
+          "sequence": 3,
+          "rect": [
+            1334,
+            -281,
+            1568,
+            -438
+          ]
+        },
+        {
+          "object_id": 50,
+          "name": null,
+          "sequence": 2,
+          "rect": [
+            75,
+            -1331,
+            241,
+            -1403
+          ]
+        },
+        {
+          "object_id": 51,
+          "name": null,
+          "sequence": 1,
+          "rect": [
+            1182,
+            -1498,
+            1435,
+            -1598
+          ]
+        }
+      ],
+      "links": [],
+      "messages": [
+        {
+          "connector_id": 9,
+          "name": null,
+          "connector_type": "Aggregation",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 16,
+          "name": "AudioModuleHalClient(ndk::SpAIBinder)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 17,
+          "name": "shared_ptr<AudioModuleHalClient>",
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 22,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 23,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 25,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 26,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 27,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 28,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 32,
+          "name": "setAudioParameter(const std::vector<::aidl::android::hardware::audio::core::VendorParameter>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 33,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 34,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 43,
+          "name": "onDevicesToDuckChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 27,
+          "start_object_name": "CarAudioFrameWork",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 44,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 45,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 47,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 48,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 27,
+          "end_object_name": "CarAudioFrameWork"
+        },
+        {
+          "connector_id": 49,
+          "name": "onDevicesToDuckChange(android.hardware.automotive.audiocontrol.DuckingInfo[])",
+          "connector_type": "Sequence",
+          "start_object_id": 27,
+          "start_object_name": "CarAudioFrameWork",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 50,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 51,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 53,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 54,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 55,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 27,
+          "end_object_name": "CarAudioFrameWork"
+        },
+        {
+          "connector_id": 56,
+          "name": "onDevicesToDuckChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 27,
+          "start_object_name": "CarAudioFrameWork",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 57,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 58,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 60,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 61,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 27,
+          "end_object_name": "CarAudioFrameWork"
+        },
+        {
+          "connector_id": 62,
+          "name": "onDevicesToDuckChange(android.hardware.automotive.audiocontrol.DuckingInfo[])",
+          "connector_type": "Sequence",
+          "start_object_id": 27,
+          "start_object_name": "CarAudioFrameWork",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 63,
+          "name": "setAudioModuleParameter(const std::vector<VendorParameter>&, boolean)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 17,
+          "end_object_name": "AudioModuleHalClient"
+        },
+        {
+          "connector_id": 64,
+          "name": "handleDuckingStateChange(const std::vector<DuckingInfo>&)",
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 66,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 17,
+          "start_object_name": "AudioModuleHalClient",
+          "end_object_id": 16,
+          "end_object_name": "AudioControl"
+        },
+        {
+          "connector_id": 67,
+          "name": null,
+          "connector_type": "Sequence",
+          "start_object_id": 16,
+          "start_object_name": "AudioControl",
+          "end_object_id": 27,
+          "end_object_name": "CarAudioFrameWork"
+        }
+      ]
+    }
+  },
+  "warnings": []
+}

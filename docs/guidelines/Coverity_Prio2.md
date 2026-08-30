@@ -1,0 +1,67 @@
+## CR-COVP2-V0.1 - 24.06.2024
+
+## Coverity Prio 2 Checks
+- **COVP201**: Find issues associated with Argument cannot be negative
+- **COVP202**: Find issues associated with Arguments in wrong order
+- **COVP203**: Find issues associated with Array compared against 0
+- **COVP204**: Find issues associated with Bad bit shift operation
+- **COVP205**: Find issues associated with Constant expression result
+- **COVP206**: Find issues associated with Copy-paste error
+- **COVP207**: Find issues associated with Data race condition
+- **COVP208**: Find issues associated with Dereference after null check
+- **COVP209**: Find issues associated with Dereference before null check
+- **COVP210**: Find issues associated with Dereference null return value
+- **COVP211**: Find issues associated with Division or modulo by float zero
+- **COVP212**: Find issues associated with Division or modulo by zero
+- **COVP213**: Find issues associated with Double unlock
+- **COVP214**: Find issues associated with Evaluation order violation
+- **COVP215**: Find issues associated with Explicit null dereferenced
+- **COVP216**: Find issues associated with Extra sizeof expression
+- **COVP217**: Find issues associated with Failure to restore non-local value
+- **COVP218**: Find issues associated with Format string vulnerability
+- **COVP219**: Find issues associated with Identical code for different branches
+- **COVP220**: Find issues associated with Ignoring number of bytes read
+- **COVP221**: Find issues associated with Improper use of negative value
+- **COVP222**: Find issues associated with Incorrect sizeof expression
+- **COVP223**: Find issues associated with Infinite loop
+- **COVP224**: Find issues associated with Infinite recursion with no exit
+- **COVP225**: Find issues associated with Invalid printf format string
+- **COVP226**: Find issues associated with Invalid type in argument to printf format specifier
+- **COVP227**: Find issues associated with Logical vs. bitwise operator
+- **COVP228**: Find issues associated with Logically dead code
+- **COVP229**: Find issues associated with Missing argument to printf format specifier
+- **COVP230**: Find issues associated with Missing break in switch
+- **COVP231**: Find issues associated with Missing unlock
+- **COVP232**: Find issues associated with Missing varargs init or cleanup
+- **COVP233**: Find issues associated with Misused comma operator
+- **COVP234**: Find issues associated with Negative loop bound
+- **COVP235**: Find issues associated with Nesting level does not match indentation
+- **COVP236**: Find issues associated with Not restoring ostream format
+- **COVP237**: Find issues associated with Operands don't affect result
+- **COVP238**: Find issues associated with Result is not floating-point
+- **COVP239**: Find issues associated with Same on both sides
+- **COVP240**: Find issues associated with Structurally dead code
+- **COVP241**: Find issues associated with Thread deadlock
+- **COVP242**: Find issues associated with Uncaught exception
+- **COVP243**: Find issues associated with Unchecked dynamic_cast
+- **COVP244**: Find issues associated with Unchecked return value
+- **COVP245**: Find issues associated with Unchecked return value from library
+- **COVP246**: Find issues associated with Unexpected control flow
+- **COVP247**: Find issues associated with Uninitialized pointer field
+- **COVP248**: Find issues associated with Uninitialized scalar field
+- **COVP249**: Find issues associated with Unintended sign extension
+- **COVP250**: Find issues associated with Unintentional integer overflow
+- **COVP251**: Find issues associated with Unsigned compared against 0
+- **COVP252**: Find issues associated with Untrusted allocation size
+- **COVP253**: Find issues associated with Untrusted array index read
+- **COVP254**: Find issues associated with Untrusted loop bound
+- **COVP255**: Find issues associated with Untrusted pointer read
+- **COVP256**: Find issues associated with Untrusted pointer write
+- **COVP257**: Find issues associated with Untrusted value as argument
+- **COVP258**: Find issues associated with Unused value
+- **COVP259**: Find issues associated with Useless call
+- **COVP260**: Find issues associated with Using invalid iterator
+- **COVP261**: Find issues associated with Value not atomically updated
+- **COVP262**: Find issues associated with Waiting while holding a lock
+- **COVP263**: Find issues associated with Wrong size argument
+- **COVP264**: Find issues associated with Wrong sizeof argument
